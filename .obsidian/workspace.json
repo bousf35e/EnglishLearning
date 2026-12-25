@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "e"
             }
+          },
+          {
+            "id": "1cb5c3dce447c04e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "学习拼读的网站.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "学习拼读的网站"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -191,11 +209,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "d1f14fbc00f14703",
+  "active": "1cb5c3dce447c04e",
   "lastOpenFiles": [
+    "e.md",
+    "学习拼读的网站.md",
+    "[Lessons.md",
     "开音节和闭音节.md",
     "常见辅音字母组合.md",
-    "e.md",
     "单词背诵进度.md"
   ]
 }
