@@ -13,7 +13,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Phonics/六级核心词汇.pdf"
+                "file": "Vocabular/六级核心词汇.pdf"
               },
               "icon": "lucide-file-text",
               "title": "六级核心词汇"
@@ -190,8 +190,8 @@
   "lastOpenFiles": [
     "Vocabular",
     "Phonics",
-    "Vocabular/all-1-120-lessons-8-31.pdf",
-    "Vocabular/PhonicsSite.md",
+    "Phonics/all-1-120-lessons-8-31.pdf",
+    "Phonics/PhonicsSite.md",
     "README.md",
     "e.md",
     "学习拼读的网站.md",
