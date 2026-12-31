@@ -8,34 +8,18 @@
         "type": "tabs",
         "children": [
           {
-            "id": "d1f14fbc00f14703",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "e.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "e"
-            }
-          },
-          {
             "id": "1cb5c3dce447c04e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "type": "pdf",
+              "state": {
+                "file": "Phonics/六级核心词汇.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "六级核心词汇"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -202,8 +186,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "1cb5c3dce447c04e",
+  "active": "040fd95300dc1e70",
   "lastOpenFiles": [
+    "Vocabular",
+    "Phonics",
+    "Vocabular/all-1-120-lessons-8-31.pdf",
+    "Vocabular/PhonicsSite.md",
+    "README.md",
     "e.md",
     "学习拼读的网站.md",
     "[Lessons.md",
