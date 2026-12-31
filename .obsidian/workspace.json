@@ -11,12 +11,17 @@
             "id": "1cb5c3dce447c04e",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Vocabular/六级核心词汇.pdf"
+                "file": "Vocabular/README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-file-text",
-              "title": "六级核心词汇"
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -186,12 +191,15 @@
       "bases:新建数据库": false
     }
   },
-  "active": "040fd95300dc1e70",
+  "active": "1cb5c3dce447c04e",
   "lastOpenFiles": [
+    "Vocabular/六级核心词汇.pdf",
+    "Phonics/README.md",
+    "Phonics/all-1-120-lessons.pdf",
+    "Phonics/PhonicsSite.md",
+    "Vocabular/README.md",
     "Vocabular",
     "Phonics",
-    "Phonics/all-1-120-lessons-8-31.pdf",
-    "Phonics/PhonicsSite.md",
     "README.md",
     "e.md",
     "学习拼读的网站.md",
